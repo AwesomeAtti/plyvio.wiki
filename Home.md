@@ -1,4 +1,3 @@
-# Wiki
 # Plyvio
 
 Plyvio is a chess library and analysis tool for organising, viewing, and analysing your games.
